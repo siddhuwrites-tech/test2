@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>Host · Fieldnote Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/host.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Fieldnote Studio home"><span class="brand-mark">f.</span> fieldnote<span class="brand-light">studio</span></a>
+    <span class="header-note">SCHEDULING, SIMPLIFIED</span>
+  </header>
+  <main class="host-page">
+    <div class="eyebrow"><span class="eyebrow-dot"></span> DEMO HOST · NO SIGN-IN</div>
+    <section class="hero">
+      <div>
+        <h1>Your time, <em>well spent.</em></h1>
+        <p class="subhead">Manage your availability and share one simple booking link.</p>
+      </div>
+      <aside class="link-card" aria-label="Your booking page link">
+        <div class="link-copy"><span class="link-label">YOUR BOOKING LINK</span><code id="booking-link"></code></div>
+        <button class="button button-dark copy-button" id="copy-link" type="button">Copy link</button>
+      </aside>
+    </section>
+
+    <section class="host-grid">
+      <div class="panel availability-panel">
+        <div class="panel-heading">
+          <div><span class="section-kicker">MAKE ROOM</span><h2>Add availability</h2></div>
+          <span class="duration-pill"><span class="clock-icon">◷</span> 30 minutes</span>
+        </div>
+        <p class="panel-copy">Choose a time in the next seven days. Your clients will see it in your timezone.</p>
+        <form id="slot-form" class="slot-form">
+          <label for="slot-start">Date and start time <span class="field-hint">· Asia/Kolkata</span></label>
+          <input id="slot-start" name="starts_at" type="datetime-local" required>
+          <button class="button button-accent" type="submit">Add 30-minute slot <span aria-hidden="true">↗</span></button>
+          <p class="form-message" id="slot-message" role="status" aria-live="polite"></p>
+        </form>
+        <div class="rule"></div>
+        <div class="panel-heading list-heading"><div><span class="section-kicker">YOUR CALENDAR</span><h2>Slots &amp; bookings</h2></div><span class="count-pill" id="slot-count">0</span></div>
+        <div id="host-list" class="host-list" aria-live="polite"><p class="muted">Loading your schedule…</p></div>
+      </div>
+      <aside class="side-note">
+        <div class="note-icon" aria-hidden="true">✳</div>
+        <h3>A little breathing room.</h3>
+        <p>Each appointment is 30 minutes. Times are shown in <strong>Asia/Kolkata</strong> for you and your clients.</p>
+        <div class="note-bottom"><span class="note-line"></span> GOOD WORK STARTS WITH A GOOD CONVERSATION</div>
+      </aside>
+    </section>
+    <footer class="site-footer"><span>FIELDNOTE STUDIO</span><span>Simple scheduling for thoughtful work.</span></footer>
+  </main>
+</body>
+</html>

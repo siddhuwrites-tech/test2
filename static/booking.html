@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <title>Book a conversation · Fieldnote Studio</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/booking.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Fieldnote Studio"><span class="brand-mark">f.</span> fieldnote<span class="brand-light">studio</span></a>
+    <span class="header-note">A GOOD PLACE TO BEGIN</span>
+  </header>
+  <main class="booking-page">
+    <div class="book-intro"><div class="eyebrow"><span class="eyebrow-dot"></span> 1:1 CONSULTATION</div><h1>Let's make time<br>for <em>what matters.</em></h1><p>A focused 30-minute conversation to talk through what you're working on and how I can help.</p></div>
+    <section class="booking-card" aria-labelledby="choose-heading">
+      <div class="booking-card-top"><div><span class="section-kicker">CHOOSE A TIME</span><h2 id="choose-heading">Find a time that works</h2></div><span class="duration-pill"><span class="clock-icon">◷</span> 30 min</span></div>
+      <p class="timezone-note"><span aria-hidden="true">◎</span> All times shown in <strong>Asia/Kolkata</strong></p>
+      <div id="slot-list" class="slot-list" aria-live="polite"><p class="muted">Finding available times…</p></div>
+      <form id="booking-form" class="booking-form" hidden>
+        <div class="selected-slot" id="selected-slot"></div>
+        <label for="client-name">Your name</label>
+        <input id="client-name" name="name" type="text" maxlength="100" autocomplete="name" required>
+        <label for="client-email">Email address</label>
+        <input id="client-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+        <button class="button button-accent submit-booking" type="submit">Confirm appointment <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="form-message" id="booking-message" role="status" aria-live="polite"></p>
+      <div id="confirmation" class="confirmation" role="status" hidden></div>
+    </section>
+    <footer class="site-footer"><span>FIELDNOTE STUDIO</span><span>Thoughtful conversations, on your time.</span></footer>
+  </main>
+</body>
+</html>
